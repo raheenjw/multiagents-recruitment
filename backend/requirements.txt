@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-openai
+langchain-ollama
+python-dotenv
+pydantic
+python-multipart
+pypdf
+beautifulsoup4
+httpx
+openai
+streamlit-mic-recorder
